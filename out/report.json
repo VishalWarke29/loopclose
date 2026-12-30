@@ -1,0 +1,192 @@
+{
+ "datasets": {
+  "city10000": {
+   "poses": 10000,
+   "constraints": 64311,
+   "chi2_initial": 55206295.64019984,
+   "cpp_lm": {
+    "chi2": 289.73476619773754,
+    "chi2_own_count": 289.7258935,
+    "iterations": 89,
+    "seconds": 7.046092631
+   },
+   "cpp_gn": {
+    "chi2": 289.73476386602744,
+    "chi2_own_count": 289.7258912,
+    "iterations": 12,
+    "seconds": 0.916577834
+   },
+   "gtsam_lm": {
+    "chi2": 289.7347635177525,
+    "seconds": 1.191234920999932,
+    "iterations": 8,
+    "rmse_to_cpp_lm_m": 0.013199555089177717
+   },
+   "gtsam_gn": {
+    "chi2": 289.73476326762045,
+    "seconds": 1.2275124779998805,
+    "iterations": 9,
+    "rmse_to_cpp_lm_m": 0.013184930433236482
+   }
+  },
+  "w20000": {
+   "poses": 20061,
+   "constraints": 26831,
+   "chi2_initial": 104295259.86399694,
+   "cpp_lm": {
+    "chi2": 2655.335559316733,
+    "chi2_own_count": 2582.319682,
+    "iterations": 200,
+    "seconds": 11.37982563
+   },
+   "cpp_gn": {
+    "chi2": 5603.155505419366,
+    "chi2_own_count": 5574.013634,
+    "iterations": 200,
+    "seconds": 5.910282409
+   },
+   "gtsam_lm": {
+    "chi2": 1155.2806176100294,
+    "seconds": 30.26261574099999,
+    "iterations": 100,
+    "rmse_to_cpp_lm_m": 101.1550761629858
+   },
+   "gtsam_gn": {
+    "chi2": 55597558.811730474,
+    "seconds": 0.39281287699986933,
+    "iterations": 2,
+    "rmse_to_cpp_lm_m": 304.02139919596567
+   }
+  },
+  "w100": {
+   "poses": 100,
+   "constraints": 300,
+   "chi2_initial": 77.08915001648128,
+   "cpp_lm": {
+    "chi2": 1.13785476725745,
+    "chi2_own_count": 1.137825183,
+    "iterations": 5,
+    "seconds": 0.001406274
+   },
+   "cpp_gn": {
+    "chi2": 1.137854767264871,
+    "chi2_own_count": 1.137825183,
+    "iterations": 5,
+    "seconds": 0.00133627
+   },
+   "gtsam_lm": {
+    "chi2": 1.1378547667107906,
+    "seconds": 0.003060032999883333,
+    "iterations": 3,
+    "rmse_to_cpp_lm_m": 3.951519964285434e-06
+   },
+   "gtsam_gn": {
+    "chi2": 1.137854766674185,
+    "seconds": 0.002445795999847178,
+    "iterations": 3,
+    "rmse_to_cpp_lm_m": 4.083092548925599e-06
+   }
+  }
+ },
+ "outliers": {
+  "0": {
+   "false_loops": 0,
+   "share_of_constraints": 0.0,
+   "plain": {
+    "rmse_to_clean_m": 7.435598992486366e-15,
+    "iterations": 89,
+    "seconds": 9.222661893
+   },
+   "huber": {
+    "rmse_to_clean_m": 9.80311993308366,
+    "iterations": 51,
+    "seconds": 4.402364869
+   },
+   "dcs": {
+    "rmse_to_clean_m": 1.902195043878119e-05,
+    "iterations": 83,
+    "seconds": 8.118431517
+   }
+  },
+  "20": {
+   "false_loops": 20,
+   "share_of_constraints": 0.0003108921048949962,
+   "plain": {
+    "rmse_to_clean_m": 46.805892308142646,
+    "iterations": 200,
+    "seconds": 41.80170998
+   },
+   "huber": {
+    "rmse_to_clean_m": 47.413188208392974,
+    "iterations": 200,
+    "seconds": 34.12213301
+   },
+   "dcs": {
+    "rmse_to_clean_m": 0.03191240741410505,
+    "iterations": 81,
+    "seconds": 8.420110905
+   }
+  },
+  "50": {
+   "false_loops": 50,
+   "share_of_constraints": 0.0007768679790556393,
+   "plain": {
+    "rmse_to_clean_m": 48.307456025525674,
+    "iterations": 200,
+    "seconds": 35.82299976
+   },
+   "huber": {
+    "rmse_to_clean_m": 46.07080955406213,
+    "iterations": 200,
+    "seconds": 37.98276976
+   },
+   "dcs": {
+    "rmse_to_clean_m": 0.015920415518652947,
+    "iterations": 80,
+    "seconds": 7.554002158
+   }
+  },
+  "100": {
+   "false_loops": 100,
+   "share_of_constraints": 0.001552529847386316,
+   "plain": {
+    "rmse_to_clean_m": 50.035765801644615,
+    "iterations": 200,
+    "seconds": 63.75520446
+   },
+   "huber": {
+    "rmse_to_clean_m": 49.0214855492297,
+    "iterations": 200,
+    "seconds": 51.81470014
+   },
+   "dcs": {
+    "rmse_to_clean_m": 0.028306875015715063,
+    "iterations": 77,
+    "seconds": 10.89203884
+   }
+  },
+  "200": {
+   "false_loops": 200,
+   "share_of_constraints": 0.0031002464695943327,
+   "plain": {
+    "rmse_to_clean_m": 50.9096549431307,
+    "iterations": 200,
+    "seconds": 157.9350979
+   },
+   "huber": {
+    "rmse_to_clean_m": 49.393675563394275,
+    "iterations": 200,
+    "seconds": 138.3379171
+   },
+   "dcs": {
+    "rmse_to_clean_m": 18.591310021139027,
+    "iterations": 55,
+    "seconds": 15.06610704
+   }
+  }
+ },
+ "machine": {
+  "cpus": 2
+ },
+ "gtsam_version": "?"
+}
